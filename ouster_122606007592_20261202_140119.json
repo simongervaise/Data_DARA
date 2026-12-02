@@ -1,0 +1,9 @@
+{
+  "source": "ouster",
+  "sensor_id": "122606007592",
+  "hostname": "169.254.187.63",
+  "n_points": 32466,
+  "timestamp_unix": 1796216479.1774068,
+  "timestamp_iso": "2026-12-02T14:01:19",
+  "frame_ref": "brut capteur Ouster (X-avant, Y-gauche, Z-haut)"
+}
