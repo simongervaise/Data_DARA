@@ -1,0 +1,25 @@
+# Métadonnées Boeing 737-800 (winglets)
+# Source dimensions : Boeing D6-58325-6 « 737 Airplane Characteristics for Airport Planning »,
+#   §2.2 General Dimensions 737-800 (valeurs de référence, à re-vérifier sur la révision ACAP courante)
+
+name: B737-800
+manufacturer: Boeing
+# Dimensions réelles en mètres
+wingspan: 35.79     # Envergure avec blended winglets (34.32 sans)
+length: 39.47       # Longueur (nez à queue)
+height: 12.55       # Hauteur (sol au sommet de la dérive)
+
+# Modèle 3D
+# Source : 3d-model.stl (export 3ds Max « STLEXP », unité arbitraire) — origine / licence À COMPLÉTER
+#
+# Conversion (2026-12-04) : unité inconnue → recalage sur la LONGUEUR réelle,
+#   facteur ×0.0242435 (1 unité = 24.24 mm), rotation nez -Y → +X, Z-up → Y-up.
+# STL à l'échelle 1:1, nez vers +X, Y vers le haut (sol à y=0), envergure sur Z, centré en X/Z.
+# Aucun étirement anisotrope appliqué.
+#
+# Écarts du maillage vs dimensions réelles (contrôle du 2026-12-04, après recalage sur la longueur) :
+#   longueur 39.47 (référence du recalage) | hauteur 12.41 (-14 cm)
+#   envergure 33.39 (-2.40 m vs 35.79 avec winglets) | stab. horizontal 13.73 (-62 cm)
+#   empattement ~15.1 (-50 cm) | section fuselage 3.94 x ~4.23 (+18 / +22 cm, fuselage un peu gros)
+# NB : les alertes bout d'aile utilisent le maillage, pas ces cotes → envergure sous-estimée
+#   d'environ 1.2 m par bout d'aile (DANGER en retard côté saumons).
