@@ -1,0 +1,28 @@
+# Métadonnées Airbus A330-300
+# Source dimensions : Airbus « A330 Aircraft Characteristics – Airport and Maintenance Planning »
+#   https://www.airbus.com/en/airport-operations-and-technical-data/aircraft-characteristics
+
+name: A330-300
+manufacturer: Airbus
+# Dimensions réelles en mètres
+wingspan: 60.30     # Envergure (aile gauche à aile droite)
+length: 63.66       # Longueur (nez à queue)
+height: 16.79       # Hauteur (sol au sommet de la dérive), valeur nominale
+
+# Modèle 3D
+# Source : import du 2026-12-07 (3d-model.stl d'origine conservé dans ce dossier)
+#   Licence / auteur : À COMPLÉTER avant toute diffusion
+#
+# Conversion : modèle d'origine en pouces → ×0.0254 (aucun recalage sur une cote).
+#   Axes d'origine : Y = longitudinal (nez vers -Y), X = envergure, Z = haut.
+#   Rotation propre (det = +1) : X = -Y_orig, Y = Z_orig, Z = -X_orig.
+# STL à l'échelle 1:1, nez vers +X, Y vers le haut, envergure sur Z.
+# Origine : centre de la boîte englobante dans le plan horizontal, sol à Y = 0.
+#
+# Écarts du maillage vs cotes constructeur (contrôle du 2026-12-07, boîte englobante) :
+#   longueur 63.48 (-18 cm) | largeur fuselage ~5.56-5.72 (≈ 5.64)
+#   envergure 59.51 (-0.79 m, environ -40 cm par bout d'aile)
+#   hauteur 15.47 (-1.3 m : train / garde au sol probablement trop bas)
+#   empennage horizontal 18.5 (≈ -0.9 m)
+# NB : les alertes bout d'aile utilisent le maillage, pas ces cotes → envergure sous-estimée
+#   d'environ 40 cm par bout d'aile (DANGER légèrement en retard côté saumons).
